@@ -1,0 +1,6 @@
+"name" mind.meshapp:
+"scripts":
+{
+"react-scripts build"
+}
+}
