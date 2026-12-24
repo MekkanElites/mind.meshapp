@@ -1,4 +1,5 @@
-"name" mind.meshapp:
+{"name":mind.meshapp:,
+"build:react-scripts build"
 "scripts":
 {
 "react-scripts build"
