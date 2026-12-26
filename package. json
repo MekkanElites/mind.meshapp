@@ -1,7 +1,7 @@
 {"name":mind.meshapp:,
 "build:react-scripts build"
-"scripts":
-{
+"scripts":,
+"dependencies":{"vite":"^5.0.0"
 "react-scripts build"
 }
 }
